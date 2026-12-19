@@ -4,13 +4,13 @@
 
 ## 单独安装
 
-例如，只安装中文润色技能 `humanizer-zh-cn`：
+以下命令会全局安装中文润色技能 `humanizer-zh-cn`，当前用户的所有项目都可使用。
 
 ```bash
-npx skills add Optrex-ActiMist/skills --skill humanizer-zh-cn
+npx skills add Optrex-ActiMist/skills --skill humanizer-zh-cn -g
 ```
 
-安装其他技能时，将 `--skill` 后的名称换成下表中的技能名即可。
+去掉 `-g` 即可仅安装到当前项目。安装其他技能时，将 `--skill` 后的名称换成下表中的技能名即可。
 
 ## 通用技能
 

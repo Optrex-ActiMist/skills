@@ -1,6 +1,16 @@
 # Skills
 
-个人 Agent 技能目录 · [通用技能](#通用技能) · [Firecrawl 系列](#firecrawl-系列)
+个人 Agent 技能目录 · [单独安装](#单独安装) · [通用技能](#通用技能) · [Firecrawl 系列](#firecrawl-系列)
+
+## 单独安装
+
+例如，只安装中文润色技能 `humanizer-zh-cn`：
+
+```bash
+npx skills add Optrex-ActiMist/skills --skill humanizer-zh-cn
+```
+
+安装其他技能时，将 `--skill` 后的名称换成下表中的技能名即可。
 
 ## 通用技能
 
